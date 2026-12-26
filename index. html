@@ -1,0 +1,55 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1">  
+<title>Happy Birthday Mom 💗</title>  
+<style>  
+body {  
+  margin: 0;  
+  min-height: 100vh;  
+  display: grid;  
+  place-items: center;  
+  background: linear-gradient(135deg,#ffdce9,#fcebdc,#eadcff);  
+  font-family: Georgia,serif;  
+  color: #874d68;  
+  text-align: center;  
+}  
+.card {  
+  background: #fffaf0ee;  
+  margin: 20px;  
+  padding: 35px 25px;  
+  border-radius: 30px;  
+  max-width: 420px;  
+  box-shadow: 0 15px 40px #b77b9540;  
+}  
+h1 { color: #c05c89; }  
+.sticker { font-size: 75px; margin: 20px; }  
+p { font-size: 17px; line-height: 1.8; }  
+button {  
+  background: #d77c9f;  
+  color: white;  
+  border: 0;  
+  padding: 13px 25px;  
+  border-radius: 30px;  
+  font-size: 15px;  
+}  
+#secret { display:none; }  
+</style>  
+</head>  
+<body>  
+<div class="card">  
+  <h1>Happy Birthday, Mom! 💗</h1>  
+  <div class="sticker">👩‍👦💐</div>    <p>  
+    Хайрт ээждээ төрсөн өдрийн мэнд хүргэе! ❤️  
+Амьдрал намайг хаашаа ч хөтөлсөн, би үргэлж таныгаа гэсэн сэтгэлтэй, таны хайр халамжийг тээж явах болно.  
+Намайг өнөөдрийн энэ хүн болоход зориулсан таны минь хайр, тэвчээр, золиос бүхэнд баярлалаа.  
+Танд минь энэ хорвоогийн хамгийн сайхан бүхнийг хүсье. Таны минь өгсөн аз жаргал, хайрыг амьдрал тань хэд дахин нугалж буцаагаасай.  
+Хаана ч байсан би үргэлж таны хүүхэд хэвээрээ. Маш их хайртай шүү, ээж ээ! 🥹❤️🌷  
+  </p>    <button onclick="document.getElementById('secret').style.display='block'">  
+    Open my heart 💌  
+  </button>    <p id="secret">  
+   Би хаана ч явсан миний гэр бол үргэлж таны минь дэргэд байдаг. Хайртай шүү, ээж ээ. 💗  
+  </p>  
+</div>  
+</body>  
+</html>  
